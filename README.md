@@ -47,8 +47,9 @@ N=512、行主序、双精度，所有版本共用同一驱动（预热 + 取 3 
   规模增大后差距缩小）。
 - **系统峰值**：cpufp 实测单核双精度 FMA 峰值 72.98 GFLOPS（4 线程），与"2.9 GHz × 2 次 FMA × 256 bit/64"的
   理论估算同量级；HPL（N=20000, NB=192, P×Q=2×4）跑到 240.81 GFLOPS，达 8 核理论峰值的 64.9%。
-- **GPU**（RTX 4060 Laptop, sm_89, 8 GB）：单精度 cuBLAS 在 N=8192 时 8579 GFLOPS，朴素内核只有 875 GFLOPS；
-  双精度因消费级卡 FP64 单元只有 FP32 的 1/64，cuBLAS 也只有 336 GFLOPS，**低于 8 线程 CPU 的 OpenBLAS**——
+- **GPU**（RTX 4060 Laptop, sm_89, 8 GB）：单精度 cuBLAS 在 N=8192 时 8579 GFLOPS，朴素内核只有 875 GFLOPS，
+  8 线程 CPU 的 OpenBLAS 是 684 GFLOPS；双精度则是另一幅景象——cuBLAS 只跑到 202 GFLOPS，
+  **低于 CPU OpenBLAS 的 337 GFLOPS**，因为消费级卡 FP64 单元只有 FP32 的 1/64。
   这是硬件规格决定的，不是实现问题。
 
 ## 目录结构
