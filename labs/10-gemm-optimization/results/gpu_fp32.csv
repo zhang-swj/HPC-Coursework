@@ -1,0 +1,16 @@
+impl,N,gflops
+cpu_openblas,512,328.99
+gpu_naive,512,289.34
+gpu_cublas,512,2016.49
+cpu_openblas,1024,384.09
+gpu_naive,1024,298.78
+gpu_cublas,1024,2638.03
+cpu_openblas,2048,512.65
+gpu_naive,2048,300.43
+gpu_cublas,2048,2903.13
+cpu_openblas,4096,577.03
+gpu_naive,4096,419.44
+gpu_cublas,4096,4611.66
+cpu_openblas,8192,683.63
+gpu_naive,8192,874.95
+gpu_cublas,8192,8578.75

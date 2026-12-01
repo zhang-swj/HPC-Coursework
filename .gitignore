@@ -1,0 +1,10 @@
+# 构建产物
+*.o
+*.x
+build/*
+!build/Makefile
+_data/
+
+# Python
+__pycache__/
+*.pyc
